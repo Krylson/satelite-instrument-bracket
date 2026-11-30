@@ -1,0 +1,7 @@
+# Ansys solver/temp output
+*_files/dp0/*/MECH/*.rst
+*.lock
+*.tmp
+~*
+.DS_Store
+Thumbs.db
