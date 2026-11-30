@@ -98,9 +98,14 @@ A notch formed at the frame next to the bolt hole, which matches the bolt-region
 ├── README.md
 ├── docs/
 │   └── Process_Flow_Bracket.pdf   # full design log (iterations, FEA, test)
-├── cad/                           # Fusion / STEP / STL files
+├── cad/
+│   └── BracketV9.stl              # final geometry (V7 in the design log = file version 9)
+├── fea/
+│   └── FEMBracketAnsys.wbpj       # Ansys Workbench project (static structural)
 └── images/                        # renders and FEA screenshots
 ```
+
+> Note: Ansys Workbench needs the `.wbpj` file together with its `FEMBracketAnsys_files/` folder to reopen the model, mesh and results.
 
 ## Tools
 
